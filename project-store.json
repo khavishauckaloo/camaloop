@@ -1,7 +1,7 @@
 {
   "name": "Camaloop",
   "tagline": "Live webcam effects as a virtual camera",
-  "description": "Your webcam, edited while it runs, published as a second camera that video\ncalls, browsers and recorders can select like any other.\n\nBlur or replace your background, hide faces, add effects, or just fix the\nlighting \u2014 then pick \"Camaloop\" instead of your real webcam in Zoom, Meet, OBS\nor a browser.\n\nLinux only, and really only tested on Ubuntu. Publishing the virtual camera\nneeds a kernel module called v4l2loopback; without it you can still preview\nevery effect, take photos and record video, but other programs will not see the\nresult.",
+  "description": "Your webcam, edited while it runs, published as a second camera that video\ncalls, browsers and recorders can select like any other.\n\nBlur or replace your background, hide faces, add effects, or just fix the\nlighting — then pick \"Camaloop\" instead of your real webcam in Zoom, Meet, OBS\nor a browser.\n\nLinux only, and really only tested on Ubuntu. Publishing the virtual camera\nneeds a kernel module called v4l2loopback; without it you can still preview\nevery effect, take photos and record video, but other programs will not see the\nresult.",
   "tags": [
     "Python",
     "PyQt5",
