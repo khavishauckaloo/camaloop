@@ -1,0 +1,36 @@
+name: release
+
+# Pushing a tag such as v1.0.0 runs the tests, builds the .deb and publishes
+# both on the Releases page.
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  tests:
+    uses: ./.github/workflows/ci.yml
+
+  release:
+    needs: tests
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: The tag matches the version
+        run: test "v$(cat VERSION)" = "$GITHUB_REF_NAME"
+      - name: Build the package
+        run: |
+          bash packaging/build-deb.sh
+          cp camaloop_*_all.deb camaloop_all.deb     # a name the README can link to
+          sha256sum camaloop_*all.deb > SHA256SUMS
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          awk -v v="${GITHUB_REF_NAME#v}" '
+            index($0, "## " v) == 1 || index($0, "## [" v "]") == 1 {on=1; next}
+            on && /^## / {exit}
+            on' CHANGELOG.md > notes.md
+          gh release create "$GITHUB_REF_NAME" camaloop_*all.deb SHA256SUMS \
+            --title "Camaloop ${GITHUB_REF_NAME#v}" --notes-file notes.md

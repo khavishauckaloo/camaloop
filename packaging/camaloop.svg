@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Camaloop</title>
+  <desc>A camera, and behind it the second camera that other applications see.</desc>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1e1e1e"
+        stroke="#e5e7eb" stroke-width="3"/>
+  <path d="M20 17H45Q51 17 51 23V36" fill="none" stroke="#a0a0a0"
+        stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="11" y="23" width="34" height="26" rx="6" fill="#e5e7eb"/>
+  <circle cx="28" cy="36" r="9" fill="#111111"/>
+  <circle cx="28" cy="36" r="4" fill="#3ecf6e"/>
+  <circle cx="30" cy="33.5" r="1.5" fill="#ffffff"/>
+</svg>

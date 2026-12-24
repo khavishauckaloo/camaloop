@@ -1,0 +1,16 @@
+# 5.15.12 crashes as soon as an application object is made.
+PyQt5>=5.15,!=5.15.12
+# Version 5 removed the face finder every face effect needs, so the
+# upper bound is deliberate rather than caution. Headless because Camaloop
+# brings its own PyQt5: the plain opencv-python wheel carries a second copy
+# of Qt whose plugins shadow it, and the window then fails to open at all.
+opencv-python-headless>=4.5,<5
+numpy>=1.20
+
+# Optional extras.
+# Pillow lets the text overlay draw accented and non-Latin names properly;
+# without it they are shown without their accents.
+# Pillow>=9.0
+#
+# mediapipe powers "Background without a green screen".
+# mediapipe>=0.10
