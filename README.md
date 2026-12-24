@@ -1,4 +1,6 @@
-<p align="center"><img src="docs/icon.png" width="128" alt="Camaloop icon"></p>
+<p align="center">
+  <img src="docs/icon.png" width="128" alt="Camaloop icon">
+</p>
 
 <h1 align="center">Camaloop</h1>
 
@@ -7,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/khavishauckaloo/camaloop/actions/workflows/ci.yml"><img src="https://github.com/khavishauckaloo/camaloop/actions/workflows/ci.yml/badge.svg" alt="tests"></a>
   <a href="https://github.com/khavishauckaloo/camaloop/releases/latest"><img src="https://img.shields.io/github/v/release/khavishauckaloo/camaloop" alt="latest release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+  <a href="https://github.com/khavishauckaloo/camaloop/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/platform-Linux-lightgrey" alt="Linux">
   <img src="https://img.shields.io/badge/python-3.9%2B-blue" alt="Python 3.9 and newer">
   <img src="https://img.shields.io/badge/coverage-96%25-brightgreen" alt="96% test coverage">
@@ -17,7 +19,9 @@ Camaloop edits your webcam live and publishes the result as a second camera. Vid
 recorders can select it like any other. Hide or replace your background, hide faces, add text or a logo,
 or fix the lighting, then pick the Camaloop camera in Zoom, Meet, Discord, OBS or a browser.
 
-![The Studio tab](docs/screenshots/studio.png)
+<p align="center">
+  <img src="docs/screenshots/studio.png" alt="The Studio tab">
+</p>
 
 ## Download
 
@@ -75,7 +79,9 @@ notification at the start and the end. Without a desktop it all happens in the t
 settings too, tick the box in Settings or run `./uninstall.sh --user --purge` (or `--system`). Virtual
 cameras and the camera driver are left alone.
 
-![The uninstall window](docs/screenshots/uninstall.png)
+<p align="center">
+  <img src="docs/screenshots/uninstall.png" alt="The uninstall window">
+</p>
 
 ## Five minutes to being live
 
@@ -96,11 +102,21 @@ A short [demo video](docs/demo.mp4) shows the interface.
 - **Capture:** photos, video recording, freeze and before/after compare.
 - **Virtual cameras:** create, rename, remove and keep them after a reboot, without typing commands.
 
-![Effects switched on](docs/screenshots/effects.png)
-![Virtual cameras](docs/screenshots/virtual-cameras.png)
-![Built-in manual](docs/screenshots/documentation.png)
-![Settings](docs/screenshots/settings.png)
-![Activity log](docs/screenshots/activity.png)
+<p align="center">
+  <img src="docs/screenshots/effects.png" alt="Effects switched on">
+</p>
+<p align="center">
+  <img src="docs/screenshots/virtual-cameras.png" alt="Virtual cameras">
+</p>
+<p align="center">
+  <img src="docs/screenshots/documentation.png" alt="Built-in manual">
+</p>
+<p align="center">
+  <img src="docs/screenshots/settings.png" alt="Settings">
+</p>
+<p align="center">
+  <img src="docs/screenshots/activity.png" alt="Activity log">
+</p>
 
 The screenshots use a drawn picture and stand-in cameras.
 
