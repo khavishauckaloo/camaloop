@@ -1,12 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <title>Camaloop</title>
-  <desc>A camera, and behind it the second camera that other applications see.</desc>
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1e1e1e"
-        stroke="#e5e7eb" stroke-width="3"/>
-  <path d="M20 17H45Q51 17 51 23V36" fill="none" stroke="#a0a0a0"
-        stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="11" y="23" width="34" height="26" rx="6" fill="#e5e7eb"/>
-  <circle cx="28" cy="36" r="9" fill="#111111"/>
-  <circle cx="28" cy="36" r="4" fill="#3ecf6e"/>
-  <circle cx="30" cy="33.5" r="1.5" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<rect x="4" y="4" width="120" height="120" rx="28" fill="#1e1e1e" stroke="#e5e7eb" stroke-width="6"/><g transform="translate(64 64) scale(.94) translate(-64 -64)"><circle cx="64" cy="64" r="34" fill="#1e1e1e" opacity="1"/><path d="M64 27a37 37 0 1 1-34 22" fill="none" stroke="#e5e7eb" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 55 30 34 45 51Z" fill="#e5e7eb" opacity="1"/><circle cx="64" cy="64" r="18" fill="#c45cff" opacity="1"/><circle cx="71" cy="57" r="5" fill="#e5e7eb" opacity="1"/></g>
 </svg>

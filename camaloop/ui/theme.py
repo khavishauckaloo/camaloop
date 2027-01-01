@@ -310,32 +310,33 @@ def draw_icon(size: int = 256) -> QPixmap:
     pixmap.fill(Qt.transparent)
     painter = QPainter(pixmap)
     painter.setRenderHint(QPainter.Antialiasing, True)
-    painter.scale(size / 64.0, size / 64.0)
+    painter.scale(size / 128.0, size / 128.0)
 
     body = QPainterPath()
-    body.addRoundedRect(QRectF(2, 2, 60, 60), 14, 14)
+    body.addRoundedRect(QRectF(4, 4, 120, 120), 28, 28)
     painter.fillPath(body, QColor("#1e1e1e"))
-    painter.setPen(QPen(QColor("#e5e7eb"), 3))
+    painter.setPen(QPen(QColor("#e5e7eb"), 6))
     painter.drawPath(body)
 
-    # The second camera, behind: the one other applications see.
-    painter.setPen(QPen(QColor("#a0a0a0"), 3, Qt.SolidLine, Qt.RoundCap, Qt.RoundJoin))
-    ghost = QPainterPath(QPointF(20, 17))
-    ghost.lineTo(45, 17)
-    ghost.quadTo(51, 17, 51, 23)
-    ghost.lineTo(51, 36)
-    painter.drawPath(ghost)
+    painter.translate(64, 64)
+    painter.scale(0.94, 0.94)
+    painter.translate(-64, -64)
 
-    # The real camera, in front.
+    # The loop, with its arrow head.
+    painter.setPen(QPen(QColor("#e5e7eb"), 9, Qt.SolidLine, Qt.RoundCap))
+    painter.drawArc(QRectF(27, 27, 74, 74), 90 * 16, -294 * 16)
+    head = QPainterPath(QPointF(22, 55))
+    head.lineTo(30, 34)
+    head.lineTo(45, 51)
+    head.closeSubpath()
+    painter.fillPath(head, QColor("#e5e7eb"))
+
+    # The lens and its glint.
     painter.setPen(Qt.NoPen)
+    painter.setBrush(QColor("#c45cff"))
+    painter.drawEllipse(QPointF(64, 64), 18, 18)
     painter.setBrush(QColor("#e5e7eb"))
-    painter.drawRoundedRect(QRectF(11, 23, 34, 26), 6, 6)
-    painter.setBrush(QColor("#111111"))
-    painter.drawEllipse(QRectF(19, 27, 18, 18))
-    painter.setBrush(QColor("#3ecf6e"))
-    painter.drawEllipse(QRectF(24, 32, 8, 8))
-    painter.setBrush(QColor("#ffffff"))
-    painter.drawEllipse(QRectF(28.5, 32, 3, 3))
+    painter.drawEllipse(QPointF(71, 57), 5, 5)
 
     painter.end()
     return pixmap
