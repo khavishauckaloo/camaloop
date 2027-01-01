@@ -1,5 +1,6 @@
-# 5.15.12 crashes as soon as an application object is made.
-PyQt5>=5.15,!=5.15.12
+# 5.15.12 crashes as soon as an application object is made, and 5.15.13
+# crashes when windows are opened and closed.
+PyQt5>=5.15,!=5.15.12,!=5.15.13
 # Version 5 removed the face finder every face effect needs, so the
 # upper bound is deliberate rather than caution. Headless because Camaloop
 # brings its own PyQt5: the plain opencv-python wheel carries a second copy
