@@ -8,11 +8,11 @@
 
 <p align="center">
   <a href="https://github.com/khavishauckaloo/camaloop/actions/workflows/ci.yml"><img src="https://github.com/khavishauckaloo/camaloop/actions/workflows/ci.yml/badge.svg" alt="tests"></a>
-  <a href="https://github.com/khavishauckaloo/camaloop/releases/latest"><img src="https://img.shields.io/github/v/release/khavishauckaloo/camaloop" alt="latest release"></a>
-  <a href="https://github.com/khavishauckaloo/camaloop/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/platform-Linux-lightgrey" alt="Linux">
-  <img src="https://img.shields.io/badge/python-3.9%2B-blue" alt="Python 3.9 and newer">
-  <img src="https://img.shields.io/badge/coverage-96%25-brightgreen" alt="96% test coverage">
+  <a href="https://github.com/khavishauckaloo/camaloop/releases/latest"><img src="https://img.shields.io/github/v/release/khavishauckaloo/camaloop?color=8b2fd0" alt="latest release"></a>
+  <a href="https://github.com/khavishauckaloo/camaloop/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-8b2fd0" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/platform-Linux-8b2fd0" alt="Linux">
+  <img src="https://img.shields.io/badge/python-3.9%2B-8b2fd0" alt="Python 3.9 and newer">
+  <img src="https://img.shields.io/badge/coverage-96%25-8b2fd0" alt="96% test coverage">
 </p>
 
 Camaloop edits your webcam live and publishes the result as a second camera. Video calls, browsers and

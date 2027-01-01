@@ -23,14 +23,14 @@ VOID = "#0b0b0b"
 PANEL = "#181818"
 RAISED = "#202020"
 HOVER = "#2f2f2f"
-LINE = "#2c2c2c"
-EDGE = "#3a3a3a"
+LINE = "#3f2a57"
+EDGE = "#5c3a82"
 TEXT = "#eeeeee"
 MUTED = "#a0a0a0"
 FAINT = "#6b6b6b"
-ACCENT = "#e5e7eb"
-ACCENT_DIM = "#8a8a8a"
-ON_ACCENT = "#111111"
+ACCENT = "#c45cff"
+ACCENT_DIM = "#8b2fd0"
+ON_ACCENT = "#ffffff"
 GREEN = "#3ecf6e"
 LIVE = "#ef5b5b"
 OK = GREEN
@@ -112,7 +112,7 @@ QPushButton:disabled {{ color: {FAINT}; background: {PANEL}; border-color: {LINE
 QPushButton[tone="primary"] {{
     background: {ACCENT}; color: {ON_ACCENT}; border: none; font-weight: 600;
 }}
-QPushButton[tone="primary"]:hover {{ background: #ffffff; }}
+QPushButton[tone="primary"]:hover {{ background: #d27bff; }}
 QPushButton[tone="primary"]:disabled {{ background: {ACCENT_DIM}; color: #333333; }}
 QPushButton[tone="live"] {{
     background: {LIVE}; color: {ON_ACCENT}; border: none; font-weight: 600;
