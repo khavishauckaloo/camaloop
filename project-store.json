@@ -12,11 +12,11 @@
   "category": "Apps",
   "type": "Media",
   "symbol": "camera",
-  "install_notes": "",
+  "install_notes": "Linux: sudo apt install ./camaloop_all.deb",
   "downloads": [
     {
       "platform": "Linux",
-      "url": "https://github.com/khavishauckaloo/camaloop/releases/latest",
+      "url": "https://github.com/khavishauckaloo/camaloop/releases/latest/download/camaloop_all.deb",
       "keep_updated": false
     }
   ],
